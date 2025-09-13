@@ -1,0 +1,125 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Main Heading */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #222;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Quote Title */
+#quote-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #444;
+  letter-spacing: 1px;
+}
+
+/* Quote Container */
+#quote-container {
+  max-width: 700px;
+  background: #fff;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Quote text */
+#quote {
+  font-style: italic;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Author */
+#author {
+  font-weight: bold;
+  color: #666;
+}
+
+/* Buttons */
+button {
+  background: #ff7e5f;
+  border: none;
+  color: #000;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#new-quote-btn {
+    width: 100%;
+}
+
+#copy-btn {
+    margin-left: 20px;
+    padding: 10px 20px;
+}
+
+#copy-btn img {
+    height: 30px;
+}
+
+.share-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#share-btn {
+    height: 55px;
+}
+
+button:hover {
+  background: #eb5d42;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+  #quote-container {
+    font-size: 1rem;
+    padding: 15px;
+  }
+  button {
+    width: 100%;
+    margin: 8px 0;
+  }
+}
